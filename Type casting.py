@@ -1,0 +1,13 @@
+Name="Jash"
+print(type(Name))
+Age=13
+print(type(Age))
+Is_student=True
+print(type(Is_student))
+Weight=40.1
+print(type(Weight))
+Age=str(Age)
+print(type(Age))
+W=int(Weight)
+print(type(W))
+print(W)
